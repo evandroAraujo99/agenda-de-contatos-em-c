@@ -1,0 +1,3 @@
+C:/Users/Evandro/Documents/FATEC/Projetos/ListaDeContatos/cmake-build-debug/CMakeFiles/ListaDeContatos.dir
+C:/Users/Evandro/Documents/FATEC/Projetos/ListaDeContatos/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Evandro/Documents/FATEC/Projetos/ListaDeContatos/cmake-build-debug/CMakeFiles/rebuild_cache.dir
